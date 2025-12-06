@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  background-size: 400% 400%;
+  animation: bgFlow 15s ease infinite, subtleMove 10s ease-in-out infinite alternate-reverse;
+}
+
+.card {
+  background: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+  background-size: 200% 200%;
+  animation: animationCard 10s ease-in-out infinite, fadeIn 1.5s ease;
+  color: azure;
+  max-width: 500px;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 20px rgba(255,255,255,0.1);
+  text-align: center;
+  backdrop-filter: blur(20px);
+}
+
+.card h2 {
+  margin-bottom: 10px;
+}
+.card p {
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.btn {
+  border: none;
+  border-radius: 15px;
+  padding: 13px 25px;
+  cursor: pointer;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(90deg, #00b4db, #0083b0);
+  background-size: 200%;
+  transition: all 0.4s ease;
+}
+
+.btn:hover {
+  background-position: right;
+  box-shadow: 0 0 10px #00b4db;
+  transform: scale(1.05);
+}
+
+@keyframes animationCard {
+  0% { background-position: 0% 50%; box-shadow: 0 0 15px rgba(255,255,255,0.05); }
+  50% { background-position: 100% 50%; box-shadow: 0 0 25px rgba(255,255,255,0.15); }
+  100% { background-position: 0% 50%; box-shadow: 0 0 15px rgba(255,255,255,0.05); }
+}
+
+@keyframes bgFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes subtleMove {
+    0% {
+        transform: scale(0.95);
+    }
+    50% {
+        transform: scale(0.93);
+    }
+    100% {
+    }
+}
